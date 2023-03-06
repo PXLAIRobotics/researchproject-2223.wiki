@@ -1,4 +1,12 @@
-Welcome to the FUS-RO-DAH documentation pages. You should find all technical info in this Wiki.
+# Welcome!
+
+... to the FUS-RO-DAH documentation pages. You should find all technical info in this Wiki.
+
+<img src="https://github.com/PXLAIRobotics/researchproject-2223/blob/main/screenshot_bot.png" height="200">
+<img src="https://github.com/PXLAIRobotics/researchproject-2223/blob/main/screenshot_mouse.png" height="200">
+<img src="https://github.com/PXLAIRobotics/researchproject-2223/blob/main/screenshot_warehouse2.png" height="200">
+
+
 
 # Contents
 
