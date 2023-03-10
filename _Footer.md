@@ -1,1 +1,1 @@
-&copy; PXL-Digital | TAI | Research Project '22-'23 | FUS-RO-DAH
+&copy; PXL-Digital | AIN | Research Project '22-'23 | FUS-RO-DAH
